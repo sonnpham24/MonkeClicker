@@ -86,3 +86,4 @@ Khi người dùng hỏi các câu hỏi thông thường về codebase, kiến 
 ## 5. Các Trường Hợp Còn Lại
 
 - Với các yêu cầu khác ngoài 3 luồng trên (hỗ trợ lệnh, câu hỏi kỹ thuật chung, thao tác phụ trợ...), AI Agent vẫn hoạt động bình thường theo quy chuẩn chung và `WORKING_GUIDE.md`.
+

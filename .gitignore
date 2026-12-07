@@ -5,6 +5,13 @@ caveman/
 ponytail/
 taste-skill/
 
+# .NET Build Outputs & IDE
+bin/
+obj/
+.vs/
+publish/
+
 # OS / Temp
 .DS_Store
 Thumbs.db
+

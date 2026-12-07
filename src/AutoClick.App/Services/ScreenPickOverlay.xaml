@@ -1,0 +1,47 @@
+<Window x:Class="AutoClick.App.Services.ScreenPickOverlay"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        WindowStyle="None"
+        AllowsTransparency="True"
+        Background="#18000000"
+        Topmost="True"
+        ShowInTaskbar="False"
+        ResizeMode="NoResize"
+        Cursor="Cross"
+        KeyDown="OnKeyDown"
+        MouseMove="OnMouseMove"
+        MouseLeftButtonDown="OnMouseLeftButtonDown"
+        MouseRightButtonDown="OnMouseRightButtonDown">
+    <Grid>
+        <Border HorizontalAlignment="Center"
+                VerticalAlignment="Top"
+                Margin="0,28,0,0"
+                Padding="18,10"
+                CornerRadius="8"
+                Background="#EE141413"
+                BorderBrush="#40FFFFFF"
+                BorderThickness="1">
+            <StackPanel Orientation="Horizontal" VerticalAlignment="Center">
+                <TextBlock Text="Click anywhere to pick position"
+                           Foreground="#FFFFFF"
+                           FontFamily="Segoe UI"
+                           FontSize="13"
+                           FontWeight="SemiBold"
+                           VerticalAlignment="Center" />
+                <TextBlock x:Name="CoordLabel"
+                           Text="  •  0, 0"
+                           Foreground="#5EEAD4"
+                           FontFamily="Consolas"
+                           FontSize="13"
+                           FontWeight="Bold"
+                           VerticalAlignment="Center" />
+                <TextBlock Text="  •  Esc to cancel"
+                           Foreground="#A8A8A3"
+                           FontFamily="Segoe UI"
+                           FontSize="12"
+                           VerticalAlignment="Center" />
+            </StackPanel>
+        </Border>
+    </Grid>
+</Window>
+

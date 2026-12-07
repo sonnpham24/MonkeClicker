@@ -1,0 +1,9 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/AutoClick.App/AutoClick.App.csproj" />
+    <Project Path="src/AutoClick.Core/AutoClick.Core.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/AutoClick.Tests/AutoClick.Tests.csproj" />
+  </Folder>
+</Solution>
