@@ -1,0 +1,10 @@
+# AI Agent Skills & External Repositories (Caveman, Ponytail, Taste-skill)
+.agents/skills/
+.taste-skill/
+caveman/
+ponytail/
+taste-skill/
+
+# OS / Temp
+.DS_Store
+Thumbs.db
