@@ -1,6 +1,6 @@
 # AI Agent Guidelines & Project Operating Manual
 
-Tài liệu này định nghĩa quy chuẩn, skills và quy trình làm việc bắt buộc cho AI Agent trong dự án `AutoClick`.
+Tài liệu này định nghĩa quy chuẩn, skills và quy trình làm việc bắt buộc cho AI Agent trong dự án `MonkeClicker`.
 
 ---
 
