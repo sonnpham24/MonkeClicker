@@ -87,3 +87,21 @@ Khi người dùng hỏi các câu hỏi thông thường về codebase, kiến 
 
 - Với các yêu cầu khác ngoài 3 luồng trên (hỗ trợ lệnh, câu hỏi kỹ thuật chung, thao tác phụ trợ...), AI Agent vẫn hoạt động bình thường theo quy chuẩn chung và `WORKING_GUIDE.md`.
 
+---
+
+## 6. Quy Trình Release & Git Push Sau Mỗi Lần Update (Bắt Buộc)
+
+Sau khi hoàn tất **mọi lần cập nhật mã nguồn** (feature mới, fix bug, refactor, cấu hình; không áp dụng cho câu hỏi chỉ đọc):
+1. **Bump `<Version>`** trong [`src/AutoClick.App/AutoClick.App.csproj`](src/AutoClick.App/AutoClick.App.csproj) theo SemVer (`MAJOR.MINOR.PATCH`):
+   - Fix bug / update nhỏ: tăng `PATCH` (`+0.0.1`).
+   - Thêm tính năng mới: tăng `MINOR` (`+0.1.0`, reset `PATCH` về `0`).
+   - Breaking change hoặc người dùng chỉ định rõ: tăng `MAJOR` hoặc dùng đúng version được yêu cầu.
+2. **Chạy test & xác minh**:
+   - Chạy `dotnet test AutoClick.slnx` và đảm bảo pass 100%.
+3. **Đóng gói bản release mới & dọn bản cũ**:
+   - Chạy `powershell -ExecutionPolicy Bypass -File .\scripts\package-release.ps1` để tự động dọn sạch các file cũ trong `release/` và đóng gói bản Portable Single-File Self-Contained (`win-x64`) mới (`MonkeClicker-v<Version>-win-x64.exe` và `MonkeClicker-v<Version>-win-x64.zip`).
+   - Thư mục `release/` được ignore trong `.gitignore` (chỉ lưu local).
+4. **Commit & Push lên GitHub**:
+   - Chạy `git add`, `git commit` (message ngắn gọn kèm version, vd: `chore: bump version to vX.Y.Z` hoặc `feat(...): ... (vX.Y.Z)`), và `git push origin master` lên `https://github.com/sonnpham24/MonkeClicker.git`.
+
+
