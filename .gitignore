@@ -11,6 +11,7 @@ obj/
 .vs/
 publish/
 release/
+.tools/
 
 # OS / Temp
 .DS_Store

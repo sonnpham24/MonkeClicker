@@ -99,8 +99,8 @@ Sau khi hoàn tất **mọi lần cập nhật mã nguồn** (feature mới, fix
 2. **Chạy test & xác minh**:
    - Chạy `dotnet test AutoClick.slnx` và đảm bảo pass 100%.
 3. **Đóng gói bản release mới & dọn bản cũ**:
-   - Chạy `powershell -ExecutionPolicy Bypass -File .\scripts\package-release.ps1` để tự động dọn sạch các file cũ trong `release/` và đóng gói bản Portable Single-File Self-Contained (`win-x64`) mới (`MonkeClicker-v<Version>-win-x64.exe` và `MonkeClicker-v<Version>-win-x64.zip`).
-   - Thư mục `release/` được ignore trong `.gitignore` (chỉ lưu local).
+   - Chạy `powershell -ExecutionPolicy Bypass -File .\scripts\package-release.ps1` để tự động dọn sạch các file cũ trong `release/` và đóng gói bản cài đặt Windows Setup (`win-x64`, Inno Setup `scripts/MonkeClicker.iss`) mới: `MonkeClicker-v<Version>-win-x64-Setup.exe`.
+   - Thư mục `release/` và `.tools/` được ignore trong `.gitignore` (chỉ lưu local).
 4. **Commit & Push lên GitHub**:
    - Chạy `git add`, `git commit` (message ngắn gọn kèm version, vd: `chore: bump version to vX.Y.Z` hoặc `feat(...): ... (vX.Y.Z)`), và `git push origin master` lên `https://github.com/sonnpham24/MonkeClicker.git`.
 
